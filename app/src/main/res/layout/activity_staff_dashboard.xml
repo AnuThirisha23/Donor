@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="0dp"
+    tools:context=".StaffDashboardActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="All Donations"
+        android:textAppearance="?attr/textAppearanceHeadline5"
+        android:padding="16dp"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:textColor="@color/primaryColor"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvAllDonations"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        tools:listitem="@layout/item_donation" />
+
+</LinearLayout>

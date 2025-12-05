@@ -1,0 +1,41 @@
+<!-- res/values/themes.xml -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.DonationApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorPrimaryVariant">@color/purple_500</item> <!-- Often a darker shade of primaryColor -->
+        <item name="colorOnPrimary">@color/white</item> <!-- Text/icon color on primaryColor background -->
+
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/secondaryColor</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item> <!-- Often a darker shade of secondaryColor -->
+        <item name="colorOnSecondary">@color/black</item> <!-- Text/icon color on secondaryColor background -->
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+
+        <!-- Customize your theme here. -->
+
+        <!-- Surface colors are used for backgrounds of components like cards, sheets, and menus. -->
+        <!-- <item name="colorSurface">@color/surface_color</item> -->
+        <!-- <item name="colorOnSurface">@color/on_surface_color</item> -->
+
+        <!-- THIS IS THE HYPOTHETICAL FIX FOR 'colorOnSurfaceVariant' -->
+        <!-- If 0x7f03010c corresponds to 'colorOnSurfaceVariant', this line (and the corresponding color in colors.xml) is key. -->
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+
+        <!-- You might also need other standard Material attributes depending on what your layouts use -->
+        <!-- For example:
+        <item name="android:textColorPrimary">@color/your_text_color_primary</item>
+        <item name="android:textColorSecondary">@color/your_text_color_secondary</item>
+        <item name="android:windowBackground">@color/your_window_background</item>
+        <item name="colorError">@color/your_error_color</item>
+        <item name="colorOnError">@color/your_on_error_color</item>
+        -->
+    </style>
+
+    <!-- You might also have a night theme in res/values-night/themes.xml -->
+    <!-- If so, ensure colorOnSurfaceVariant (or the actual missing attribute) is also defined there. -->
+
+</resources>

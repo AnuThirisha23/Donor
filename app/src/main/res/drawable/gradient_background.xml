@@ -1,0 +1,6 @@
+<!-- res/drawable/gradient_background.xml -->
+<gradient xmlns:android="http://schemas.android.com/apk/res/android"
+    android:angle="45"
+    android:startColor="#4CAF50"
+    android:endColor="#388E3C"
+    android:type="linear" />

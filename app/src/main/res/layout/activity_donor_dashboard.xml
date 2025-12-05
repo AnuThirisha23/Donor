@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/backgroundLight"
+    tools:context=".DonorDashboardActivity">
+
+    <TextView
+        android:id="@+id/tvDashboardTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Donor Dashboard"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/primaryColor"
+        android:layout_marginBottom="48dp"/>
+
+    <Button
+        android:id="@+id/btnMakeDonation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Make a Donation"
+        android:textSize="18sp"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp"
+        android:layout_marginBottom="24dp"
+        android:backgroundTint="@color/primaryColor"
+        android:textColor="@android:color/white"
+        app:cornerRadius="8dp"/>
+
+    <Button
+        android:id="@+id/btnViewBasket"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View My Basket"
+        android:textSize="18sp"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp"
+        android:layout_marginBottom="24dp"
+        android:backgroundTint="@color/secondaryColor"
+        android:textColor="@android:color/white"
+        app:cornerRadius="8dp"/>
+
+    <Button
+        android:id="@+id/btnViewDonationHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Donation History"
+        android:textSize="18sp"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp"
+        android:backgroundTint="@color/accentColor"
+        android:textColor="@android:color/white"
+        app:cornerRadius="8dp"/>
+
+    <!-- You can add a logout button here later if needed -->
+    <!-- <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Logout"
+        android:layout_marginTop="48dp"
+        android:backgroundTint="@android:color/darker_gray"
+        android:textColor="@android:color/white"/> -->
+
+</LinearLayout>

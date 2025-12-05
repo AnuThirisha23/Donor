@@ -1,0 +1,15 @@
+<!-- strings.xml -->
+<resources>
+    <string name="app_name">Donor</string>
+    <string name="select_donation_category">Select Donation Category</string>
+    <string name="food">Food</string>
+    <string name="clothes">Clothes</string>
+    <string name="money">Money</string>
+    <string name="toys">Toys</string>
+    <string name="miscellaneous">Miscellaneous</string>
+    <string name="empty_list_icon_description">Empty list icon</string>
+    <string name="empty_list_default_message">Your list is currently empty.</string>
+
+    <!-- This is the missing string resource -->
+    <string name="donation_item_image_description">Image of the donated item</string>
+</resources>
